@@ -1,7 +1,7 @@
 plugins { id "com.android.application" }
 android {
     namespace "com.firecat.browser"
-    compileSdk 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
         applicationId "com.firecat.browser"
         minSdk 26
